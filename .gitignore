@@ -1,6 +1,13 @@
 # Fichiers generes
 out/
 
+# Videos de demo : seules doc/demo.gif et doc/demo.mp4 (affichees dans le README) sont versionnees
+doc/demo_linkedin.mp4
+*.webm
+
+# Notes personnelles
+doc/preparation_questions.md
+
 # Secrets
 .env
 .env.*

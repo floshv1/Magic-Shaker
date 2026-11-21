@@ -4,6 +4,10 @@ Transforme un export UserShaker (CSV, schéma 1.0) en modèle SysML v2 traçable
 parseur OMG, avec une interface Streamlit et un assistant LLM qui propose (l'humain valide).
 Le contexte complet et les règles du projet sont dans [`CLAUDE.md`](CLAUDE.md).
 
+![Démo : import de l'export, choix des use cases, traçabilité, diagrammes, fichiers .sysml, points à valider](doc/demo.gif)
+
+Version complète en 1080p : [`doc/demo.mp4`](doc/demo.mp4) (1 min 16).
+
 ## Démarrage
 
 ```sh
